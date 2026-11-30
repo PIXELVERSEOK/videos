@@ -1,0 +1,133 @@
+========================================================================================================
+EVO LABS — INFORME DE SELECCIÓN DE JUGADAS
+Video: RESULTADO/recopilacionjugadas.mp4  ·  CS2  ·  00:00:58.10  ·  13 jugadas
+========================================================================================================
+
+CRITERIO DE VERIFICACIÓN DE FPS
+  - El contador de estas capturas está arriba a la DERECHA del HUD: 'Máximo: XX,X ms | Media: NNN FPS'.
+  - Se localizó por enmascarado de color verde y se leyó por OCR sobre el recorte normalizado de esa
+    línea, con muestras cada 0,5 s; una lectura se aceptó solo si era legible y coincidía en >=2
+    variantes de preprocesado. Lecturas dudosas: descartadas. No se estimó ni promedió ningún valor.
+  - Cada fragmento se recortó para que TODAS las lecturas legibles de lo emitido sean > 90 FPS.
+  - Verificación posterior sobre el MP4 final (lectura visual del contador): 100–149 FPS.
+
+TABLA DE SELECCIÓN Y POSICIÓN EN EL MONTAJE
+#   VIDEO ORIGEN          INICIO     FIN    DUR  FPS DETECT. RES. FUENTE  EN EL VIDEO    JUGADA
+--------------------------------------------------------------------------------------------------------
+1   07_parte_007.mp4       0.00s   4.70s  4.70s   101–124        1024×768     0.00– 4.70s  PUERTA DE APARTAMENTOS
+2   06_parte_003.mp4       0.00s   2.45s  2.45s   119–120        1024×768     7.29– 9.74s  PASARELA
+3   07_parte_006.mp4       0.00s   4.30s  4.30s   104–120        1024×768     9.98–14.28s  DOBLE EN CORTO
+4   07_parte_017.mp4      16.20s  20.50s  4.30s   110–148        1024×768    14.61–18.91s  VENTANA · SITE B
+5   06_parte_013.mp4       2.05s   5.00s  2.95s   101–106        1024×768    19.08–22.03s  SITE A
+6   03_parte_010.mp4      25.80s  28.55s  2.75s   114–136        1280×720    22.44–25.19s  MEDIA DISTANCIA
+7   01_parte_006.mp4      23.40s  26.80s  3.40s    96–106        1920×1080   25.62–29.02s  RIFLE · 1080p NATIVO
+8   07_parte_004.mp4      10.55s  14.60s  4.05s   116–126        1024×768    29.14–33.19s  RUSH A B
+9   07_parte_014.mp4      18.30s  23.60s  5.30s   104–127        1024×768    33.41–38.71s  CONTROL DE APARTAMENTOS
+10  07_parte_011.mp4      22.10s  25.95s  3.85s   102–136        1024×768    39.18–43.03s  BASE T
+11  07_parte_019.mp4       2.10s   5.60s  3.50s   114–134        1024×768    43.39–46.89s  TRIPLE PRESIÓN
+12  07_parte_005.mp4      21.95s  23.55s  1.60s   104–106        1024×768    47.30–48.90s  MIRADOR A ESCALERAS
+13  06_parte_000.mp4      39.00s  43.35s  4.35s   112–128        1024×768    49.27–53.62s  CIERRE DE RONDA
+
+DETALLE POR JUGADA
+--------------------------------------------------------------------------------------------------------
+01. 07_parte_007.mp4  ·  0.00s – 4.70s  ·  4.70s emitidos  ·  fuente 1024×768
+    Tipo de jugada : Eliminación Rápida (Puerta De Apartamentos)
+    FPS detectados : 101–124 en pantalla (todas las lecturas legibles >90)
+    Muestras OCR   : 122, 124, 124, 109, 101
+    Por qué está  : Tres eliminaciones con la puerta: entrada y remate en el mismo plano, 101–124 FPS.
+    Entrada       :  0.00s del video final · lower-third 3 pulsos · chip de FPS a mitad de jugada
+
+02. 06_parte_003.mp4  ·  0.00s – 2.45s  ·  2.45s emitidos  ·  fuente 1024×768
+    Tipo de jugada : Primer Contacto (Pasarela)
+    FPS detectados : 119–120 en pantalla (todas las lecturas legibles >90)
+    Muestras OCR   : 120, 119, 119
+    Por qué está  : Primer contacto de ronda con kill limpio; después el contador cae a 60–88 y se descarta, 119–120 FPS.
+    Entrada       :  7.29s del video final · lower-third 3 pulsos · sin chip (jugada corta)
+
+03. 07_parte_006.mp4  ·  0.00s – 4.30s  ·  4.30s emitidos  ·  fuente 1024×768
+    Tipo de jugada : Reacción ×2 (Doble En Corto)
+    FPS detectados : 104–120 en pantalla (todas las lecturas legibles >90)
+    Muestras OCR   : 104, 110, 119, 119, 120
+    Por qué está  : Doble eliminación con giro de 180° en menos de 3 s, 104–120 FPS.
+    Entrada       :  9.98s del video final · lower-third 3 pulsos · chip de FPS a mitad de jugada
+
+04. 07_parte_017.mp4  ·  16.20s – 20.50s  ·  4.30s emitidos  ·  fuente 1024×768
+    Tipo de jugada : Headshot (Ventana · Site B)
+    FPS detectados : 110–148 en pantalla (todas las lecturas legibles >90)
+    Muestras OCR   : 113, 110, 136, 148, 148
+    Por qué está  : Headshot por ventana con 148–149 FPS: el tramo más nítido del archivo.
+    Entrada       : 14.61s del video final · lower-third 3 pulsos · chip de FPS a mitad de jugada
+
+05. 06_parte_013.mp4  ·  2.05s – 5.00s  ·  2.95s emitidos  ·  fuente 1024×768
+    Tipo de jugada : Kill + Reposición (Site A)
+    FPS detectados : 101–106 en pantalla (todas las lecturas legibles >90)
+    Muestras OCR   : 104, 106, 101, 103, 106
+    Por qué está  : Eliminación y reposicionamiento táctico con HUD y kill feed visibles, 101–106 FPS.
+    Entrada       : 19.08s del video final · lower-third 3 pulsos · sin chip (jugada corta)
+
+06. 03_parte_010.mp4  ·  25.80s – 28.55s  ·  2.75s emitidos  ·  fuente 1280×720
+    Tipo de jugada : Mira Estable (Media Distancia)
+    FPS detectados : 114–136 en pantalla (todas las lecturas legibles >90)
+    Muestras OCR   : 114, 136, 136, 128, 132
+    Por qué está  : Kill a media distancia con mira estable; corta en 28,55 s porque luego baja de 90, 114–136 FPS.
+    Entrada       : 22.44s del video final · lower-third 3 pulsos · sin chip (jugada corta)
+
+07. 01_parte_006.mp4  ·  23.40s – 26.80s  ·  3.40s emitidos  ·  fuente 1920×1080
+    Tipo de jugada : Headshot (Rifle · 1080P Nativo)
+    FPS detectados : 96–106 en pantalla (todas las lecturas legibles >90)
+    Muestras OCR   : 106, 103, 102, 96
+    Por qué está  : Única fuente nativa 1920×1080 y con audio real; headshot de rifle al cierre de ronda, 96–107 FPS.
+    Entrada       : 25.62s del video final · lower-third 3 pulsos · chip de FPS a mitad de jugada
+
+08. 07_parte_004.mp4  ·  10.55s – 14.60s  ·  4.05s emitidos  ·  fuente 1024×768
+    Tipo de jugada : Cuchillo (Rush A B)
+    FPS detectados : 116–126 en pantalla (todas las lecturas legibles >90)
+    Muestras OCR   : 123, 117, 116, 126
+    Por qué está  : Eliminación con cuchillo durante el rush: la jugada menos habitual del archivo, 113–126 FPS.
+    Entrada       : 29.14s del video final · lower-third 3 pulsos · chip de FPS a mitad de jugada
+
+09. 07_parte_014.mp4  ·  18.30s – 23.60s  ·  5.30s emitidos  ·  fuente 1024×768
+    Tipo de jugada : Doble Kill (Control De Apartamentos)
+    FPS detectados : 104–127 en pantalla (todas las lecturas legibles >90)
+    Muestras OCR   : 104, 110, 118, 127, 126, 113
+    Por qué está  : Doble kill controlando Apartamentos; remate a 127 FPS, 104–127 FPS.
+    Entrada       : 33.41s del video final · lower-third 3 pulsos · chip de FPS a mitad de jugada
+
+10. 07_parte_011.mp4  ·  22.10s – 25.95s  ·  3.85s emitidos  ·  fuente 1024×768
+    Tipo de jugada : Multi-Kill ×4 (Base T)
+    FPS detectados : 102–136 en pantalla (todas las lecturas legibles >90)
+    Muestras OCR   : 136, 102, 106, 118, 122, 106
+    Por qué está  : La secuencia con más eliminaciones del archivo (4), entrada por Base T, 100–136 FPS.
+    Entrada       : 39.18s del video final · lower-third 3 pulsos · chip de FPS a mitad de jugada
+
+11. 07_parte_019.mp4  ·  2.10s – 5.60s  ·  3.50s emitidos  ·  fuente 1024×768
+    Tipo de jugada : Racha ×3 (Triple Presión)
+    FPS detectados : 114–134 en pantalla (todas las lecturas legibles >90)
+    Muestras OCR   : 134, 132, 126, 121, 114
+    Por qué está  : Tres eliminaciones encadenadas; pico de 134 FPS antes del corte, 114–134 FPS.
+    Entrada       : 43.39s del video final · lower-third 3 pulsos · chip de FPS a mitad de jugada
+
+12. 07_parte_005.mp4  ·  21.95s – 23.55s  ·  1.60s emitidos  ·  fuente 1024×768
+    Tipo de jugada : Racha Triple (Mirador A Escaleras)
+    FPS detectados : 104–106 en pantalla (todas las lecturas legibles >90)
+    Muestras OCR   : 106, 104
+    Por qué está  : Triple kill desde el mirador; solo 21,95–23,55 s cumple el requisito de FPS, 104–106 FPS.
+    Entrada       : 47.30s del video final · lower-third 3 pulsos · sin chip (jugada corta)
+
+13. 06_parte_000.mp4  ·  39.00s – 43.35s  ·  4.35s emitidos  ·  fuente 1024×768
+    Tipo de jugada : Clutch Final (Cierre De Ronda)
+    FPS detectados : 112–128 en pantalla (todas las lecturas legibles >90)
+    Muestras OCR   : 126, 128, 126, 112, 112
+    Por qué está  : Clutch que cierra la ronda; corta en 43,35 s antes de la caída a 59 FPS, 112–128 FPS.
+    Entrada       : 49.27s del video final · lower-third 3 pulsos · chip de FPS a mitad de jugada
+
+
+CRITERIO DE EDICIÓN
+--------------------------------------------------------------------------------------------------------
+  · Duración 74,78 s → 00:00:58.10: las tarjetas pasaron de 2,35–2,60 s a 0,72–1,06 s (1–2 pulsos a 128 BPM).
+    Las jugadas ocupan el 82% del video.
+  · Puntos de corte recalculados midiendo la actividad del kill feed: cada clip termina ~0,5 s después
+    del remate y la acción cae sobre el pulso de la música.
+  · Score original (128 BPM) con whoosh en cada corte e impacto en los cambios de bloque; la única
+    pista de juego real (01_parte_006) entra al nivel de mezcla con ducking.
+

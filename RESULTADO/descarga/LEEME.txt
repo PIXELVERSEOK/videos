@@ -1,0 +1,7 @@
+Partes del montaje final (CS2 EVO LABS).
+
+Windows: clic derecho en armar.ps1 > "Ejecutar con PowerShell".
+Mac/Linux: sh armar.sh
+
+Resultado: recopilacionjugadas.mp4 (00:58.10, 1920x1080 60fps, H.264, AAC 48 kHz)
+MD5: 872d241b859cb340d43c3a9c318f86fe

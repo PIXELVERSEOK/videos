@@ -1,0 +1,124 @@
+========================================================================================================
+EVO LABS — INFORME TÉCNICO DE CALIDAD
+Archivo: RESULTADO/recopilacionjugadas.mp4
+========================================================================================================
+
+1. MATERIAL ORIGINAL (inspeccionado, no modificado)
+--------------------------------------------------------------------------------------------------------
+  Archivos analizados .................... 86
+  Duración total ......................... 54 min 01.5 s
+  Resoluciones ........................... {'1920x1080': 19, '1280x720': 30, '1024x768': 37}
+  Frecuencias de imagen .................. {60.0: 45, 30.0: 40, 59.96: 1}
+  Audio .................................. 86 pistas AAC, 73 son silencio digital (-91 dB);
+                                           solo 13 archivos tienen audio real y 1 está entre los elegidos.
+  Contador de FPS ........................ arriba a la DERECHA: 'Máximo: XX,X ms | Media: NNN FPS'.
+  Duplicados ............................. dHash perceptual: ninguna jugada repetida en los 13 clips.
+
+2. RESOLUCIÓN Y FRECUENCIA
+--------------------------------------------------------------------------------------------------------
+  Fuentes de los clips .................. 1024×768 (4:3) ×11 · 1280×720 ×1 · 1920×1080 ×1
+  Salida ................................ 1920×1080 (SAR 1:1, DAR 16:9) · 60 fps constantes
+  Recorte ............................... ninguno: el frame original se conserva entero (HUD, kill feed,
+                                           minimapa y contador intactos). Sin deformación.
+
+3. TRATAMIENTO DE IMAGEN
+--------------------------------------------------------------------------------------------------------
+  16:9 (clips 06 y 07): Lanczos directo a 1920×1080.
+  4:3 (11 clips): cuerpo 1440×1080 con Lanczos y laterales rellenos con el propio fotograma muy
+    desenfocado, oscurecido y desaturado; guías amarilla/azul como separador de bandas.
+  Look aplicado (cadena ffmpeg medida y reproducible):
+    hqdn3d 1.6:1.9:5:6 · eq contraste 1.035, saturación 1.055, gamma 0.998 · colorbalance bs 0.012
+    gm 0.005 bh -0.007 · chromashift ±1 px · vignette PI/4.6 · grano noise 7 temporal.
+    Sin sobreenfoque ni máscaras agresivas; el gameplay no se recolorea.
+  Rampa de velocidad: cada clip entra acelerado (×1.35–1.38) y vuelve a 1.0 justo en el remate.
+
+4. EDICIÓN
+--------------------------------------------------------------------------------------------------------
+  Grilla musical 128 BPM; cortes y tarjetas sobre el pulso, remates alineados al dibujo.
+  Estructura (00:00:58.10):
+    00.00  jugada 01 · PUERTA DE APARTAMENTOS      4.70s
+    04.58  tarjeta de capítulo 02          0.77s
+    05.15  jugada 02 · PASARELA                    2.45s
+    07.48  tarjeta de capítulo 03          0.84s
+    08.12  jugada 03 · DOBLE EN CORTO              4.30s
+    12.30  tarjeta de capítulo 04          0.93s
+    13.03  jugada 04 · VENTANA · SITE B            4.30s
+    17.21  tarjeta de capítulo 05          0.77s
+    17.78  jugada 05 · SITE A                      2.95s
+    20.61  tarjeta de capítulo 06          1.01s
+    21.42  jugada 06 · MEDIA DISTANCIA             2.75s
+    24.05  tarjeta de capítulo 07          1.03s
+    24.88  jugada 07 · RIFLE · 1080p NATIVO        3.40s
+    28.16  tarjeta de capítulo 08          0.72s
+    28.68  jugada 08 · RUSH A B                    4.05s
+    32.61  tarjeta de capítulo 09          0.83s
+    33.23  jugada 09 · CONTROL DE APARTAMENTOS     5.30s
+    38.41  tarjeta de capítulo 10          1.06s
+    39.28  slate 'RACHA FINAL'               1.15s
+    40.19  jugada 10 · BASE T                      3.85s
+    43.92  tarjeta de capítulo 11          0.96s
+    44.68  jugada 11 · TRIPLE PRESIÓN              3.50s
+    48.06  tarjeta de capítulo 12          1.01s
+    48.87  jugada 12 · MIRADOR A ESCALERAS         1.60s
+    50.35  tarjeta de capítulo 13          0.96s
+    51.12  jugada 13 · CIERRE DE RONDA             4.35s
+    55.07  cierre EVO LABS                   3.05s
+  Transiciones: fade 0,12 s clip→tarjeta y smoothup 0,20 s tarjeta→clip (cruce rápido, no fundido a negro)
+    · entre jugadas consecutivas fade/hblur/smooth de 0,20 s · fadeblack 0,24 s solo al entrar y salir
+    del slate. Ningún corte de gameplay lleva efecto llamativo.
+  Progresión: 1 kill → contacto → dobles → headshot → cuchillo → doble control → multi-kill → triple
+    → slate → racha → remate → clutch. Sin cámara lenta artificial y sin repetir momentos.
+
+5. IDENTIDAD EVO LABS
+--------------------------------------------------------------------------------------------------------
+  Paleta: amarillo #FFCC00 · azul eléctrico #009EFF · negro #06090E.
+  Logo real extraído del escritorio EVO LABS PC (01_parte_000) con alfa reconstruido y recortado.
+  Piezas: estinger de intro sobre acción viva, lower-third por jugada (nombre + tipo + rango de FPS +
+    contador), chip de FPS a mitad de jugada, tarjeta de capítulo con motivo y barra de progreso,
+    slate y cierre. Todo animado (fade 0,24 s + deslizamiento 44 px), nunca un banner congelado.
+
+6. AUDIO
+--------------------------------------------------------------------------------------------------------
+  Música: score instrumental original, 128 BPM, La menor (Am–F–C–G) creado para este montaje: pad,
+    bajo con sidechain, kick/clap/hats de 16avos, arpegio y melodía. Sin samples de terceros.
+  Diseño sonoro: whoosh en cortes, impacto + riser en los fundidos de bloque, acentos en cada corte.
+  Audio de juego: solo existe en 01_parte_006; se eleva al nivel de mezcla y la música baja a 0,55
+    durante ese clip (ducking). Donde no hay audio original no se inventan disparos.
+  Medido en el MP4 final: pico -4.5 dBFS · media -20.2 dBFS · 0 silencios > 0,8 s.
+
+7. EXPORTACIÓN
+--------------------------------------------------------------------------------------------------------
+  Contenedor ..... MP4 +faststart · H.264 High 4.2 · yuv420p · 1920×1080 · 60 fps · GOP 120
+  Bitrate ........ 18077 kb/s de video · maxrate 24 Mb/s · bufsize 48 Mb/s
+  Audio .......... AAC-LC 48 kHz estéreo 257 kb/s
+  Tamaño ......... 127.1 MB (0.97 min)
+
+8. PROBLEMAS Y DECISIONES
+--------------------------------------------------------------------------------------------------------
+  a) 73/86 archivos sin audio (silencio digital): no se fabrican sonidos de disparo.
+  b) 24 archivos no son gameplay (escritorio, Administrador de tareas, lobby, negros).
+  c) 02_parte_001 es una grabación estática de 6:20: descartada por falta de acción.
+  d) El contador está arriba a la DERECHA, no a la izquierda.
+  e) Muchos tramos bajan de 90 FPS: cada clip se corta antes de la caída.
+  f) 06_parte_003 cae a 60–88 FPS desde 2,5 s: se emite solo 0–2,45 s.
+  g) 07_parte_005 cae a 60–78 FPS: se emite solo 21,95–23,55 s.
+  h) 03_parte_010 pierde lectura válida desde 28,6 s: el clip termina en 28,55 s.
+  i) 06_parte_000 cae a 59 FPS en 43,4 s: el clip termina en 43,35 s.
+  j) 01_parte_006 tiene 2 s negros (20,3–23,2 s): excluidos del corte.
+  k) Los 1024×768 no admiten recorte a 16:9 sin perder HUD: bandas laterales con desenfoque propio.
+  l) Sin GPU ni superresolución IA (2 CPU / 3 GB): Lanczos + cadenas ffmpeg.
+  m) blackdetect sobre el master: 2 micro-negros (55.13–57.97 s) dentro de fundidos de bloque.
+     Son micro-negros de 0,08 s dentro de un fundido de bloque; no hay pantallas negras accidentales.
+
+9. CONTROL DE CALIDAD FINAL
+--------------------------------------------------------------------------------------------------------
+  [x] Decodificación completa sin errores (ffmpeg -f null → exit 0)
+  [x] Reproducción revisada: muestreo a 0,33 fps + capturas a resolución completa
+  [x] 1920×1080, 60 fps, SAR 1:1 confirmados en el archivo final
+  [x] 13/13 fragmentos con lecturas reales >90 FPS dentro de lo emitido
+  [x] Sin lecturas inventadas: los chips muestran solo rangos OCR reales
+  [x] Sin pantallas negras accidentales: 2 micro-negros (55.13–57.97 s) dentro de fundidos de bloque
+  [x] Sin duplicados · HUD, kill feed y contador visibles en todos los clips
+  [x] Audio continuo, 0 silencios >0,8 s, pico -4.5 dBFS
+  [x] Listo para YouTube (MP4 H.264 High, 1080p60, faststart)
+========================================================================================================

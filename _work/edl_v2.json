@@ -1,0 +1,527 @@
+{
+ "total": 56.317,
+ "beat": 0.4545,
+ "bar": 1.8182,
+ "xf": 0.3,
+ "intro": 2.42,
+ "outro_fade": 0.6,
+ "nodes": [
+  {
+   "kind": "clip",
+   "idx": 0,
+   "dur": 7.12,
+   "start": 0.0
+  },
+  {
+   "kind": "card",
+   "idx": 1,
+   "dur": 0.769,
+   "start": 6.82
+  },
+  {
+   "kind": "clip",
+   "idx": 1,
+   "dur": 2.45,
+   "start": 7.289
+  },
+  {
+   "kind": "card",
+   "idx": 2,
+   "dur": 0.842,
+   "start": 9.439
+  },
+  {
+   "kind": "clip",
+   "idx": 2,
+   "dur": 4.3,
+   "start": 9.981
+  },
+  {
+   "kind": "card",
+   "idx": 3,
+   "dur": 0.926,
+   "start": 13.981
+  },
+  {
+   "kind": "clip",
+   "idx": 3,
+   "dur": 4.3,
+   "start": 14.607
+  },
+  {
+   "kind": "card",
+   "idx": 4,
+   "dur": 0.773,
+   "start": 18.607
+  },
+  {
+   "kind": "clip",
+   "idx": 4,
+   "dur": 2.95,
+   "start": 19.08
+  },
+  {
+   "kind": "card",
+   "idx": 5,
+   "dur": 1.011,
+   "start": 21.73
+  },
+  {
+   "kind": "clip",
+   "idx": 5,
+   "dur": 2.75,
+   "start": 22.441
+  },
+  {
+   "kind": "card",
+   "idx": 6,
+   "dur": 1.028,
+   "start": 24.891
+  },
+  {
+   "kind": "clip",
+   "idx": 6,
+   "dur": 3.4,
+   "start": 25.619
+  },
+  {
+   "kind": "card",
+   "idx": 7,
+   "dur": 0.717,
+   "start": 28.719
+  },
+  {
+   "kind": "clip",
+   "idx": 7,
+   "dur": 4.05,
+   "start": 29.136
+  },
+  {
+   "kind": "card",
+   "idx": 8,
+   "dur": 0.826,
+   "start": 32.886
+  },
+  {
+   "kind": "clip",
+   "idx": 8,
+   "dur": 5.3,
+   "start": 33.412
+  },
+  {
+   "kind": "card",
+   "idx": 9,
+   "dur": 1.065,
+   "start": 38.412
+  },
+  {
+   "kind": "clip",
+   "idx": 9,
+   "dur": 3.85,
+   "start": 39.177
+  },
+  {
+   "kind": "card",
+   "idx": 10,
+   "dur": 0.962,
+   "start": 42.727
+  },
+  {
+   "kind": "clip",
+   "idx": 10,
+   "dur": 3.5,
+   "start": 43.389
+  },
+  {
+   "kind": "card",
+   "idx": 11,
+   "dur": 1.013,
+   "start": 46.589
+  },
+  {
+   "kind": "clip",
+   "idx": 11,
+   "dur": 1.6,
+   "start": 47.302
+  },
+  {
+   "kind": "card",
+   "idx": 12,
+   "dur": 0.965,
+   "start": 48.602
+  },
+  {
+   "kind": "clip",
+   "idx": 12,
+   "dur": 4.35,
+   "start": 49.267
+  },
+  {
+   "kind": "end",
+   "idx": 13,
+   "dur": 3.0,
+   "start": 53.317
+  }
+ ],
+ "clips": [
+  {
+   "idx": 1,
+   "file": "07_parte_007.mp4",
+   "in": 0.0,
+   "out": 4.7,
+   "dur": 4.7,
+   "fps": [
+    122,
+    124,
+    124,
+    109,
+    101
+   ],
+   "label": "PUERTA DE APARTAMENTOS",
+   "tag": "ELIMINACIÓN RÁPIDA",
+   "reason": "Tres eliminaciones con la puerta: entrada y remate en el mismo plano, 101–124 FPS.",
+   "start": 0.0,
+   "src": [
+    1024,
+    768
+   ],
+   "content": [
+    1024,
+    768,
+    0,
+    0
+   ]
+  },
+  {
+   "idx": 2,
+   "file": "06_parte_003.mp4",
+   "in": 0.0,
+   "out": 2.45,
+   "dur": 2.45,
+   "fps": [
+    120,
+    119,
+    119
+   ],
+   "label": "PASARELA",
+   "tag": "PRIMER CONTACTO",
+   "reason": "Primer contacto de ronda con kill limpio; después el contador cae a 60–88 y se descarta, 119–120 FPS.",
+   "start": 7.289,
+   "src": [
+    1024,
+    768
+   ],
+   "content": [
+    1024,
+    768,
+    0,
+    0
+   ]
+  },
+  {
+   "idx": 3,
+   "file": "07_parte_006.mp4",
+   "in": 0.0,
+   "out": 4.3,
+   "dur": 4.3,
+   "fps": [
+    104,
+    110,
+    119,
+    119,
+    120
+   ],
+   "label": "DOBLE EN CORTO",
+   "tag": "REACCIÓN ×2",
+   "reason": "Doble eliminación con giro de 180° en menos de 3 s, 104–120 FPS.",
+   "start": 9.981,
+   "src": [
+    1024,
+    768
+   ],
+   "content": [
+    1024,
+    768,
+    0,
+    0
+   ]
+  },
+  {
+   "idx": 4,
+   "file": "07_parte_017.mp4",
+   "in": 16.2,
+   "out": 20.5,
+   "dur": 4.3,
+   "fps": [
+    113,
+    110,
+    136,
+    148,
+    148
+   ],
+   "label": "VENTANA · SITE B",
+   "tag": "HEADSHOT",
+   "reason": "Headshot por ventana con 148–149 FPS: el tramo más nítido del archivo.",
+   "start": 14.607,
+   "src": [
+    1024,
+    768
+   ],
+   "content": [
+    1024,
+    768,
+    0,
+    0
+   ]
+  },
+  {
+   "idx": 5,
+   "file": "06_parte_013.mp4",
+   "in": 2.05,
+   "out": 5.0,
+   "dur": 2.95,
+   "fps": [
+    104,
+    106,
+    101,
+    103,
+    106
+   ],
+   "label": "SITE A",
+   "tag": "KILL + REPOSICIÓN",
+   "reason": "Eliminación y reposicionamiento táctico con HUD y kill feed visibles, 101–106 FPS.",
+   "start": 19.08,
+   "src": [
+    1024,
+    768
+   ],
+   "content": [
+    1024,
+    768,
+    0,
+    0
+   ]
+  },
+  {
+   "idx": 6,
+   "file": "03_parte_010.mp4",
+   "in": 25.8,
+   "out": 28.55,
+   "dur": 2.75,
+   "fps": [
+    114,
+    136,
+    136,
+    128,
+    132
+   ],
+   "label": "MEDIA DISTANCIA",
+   "tag": "MIRA ESTABLE",
+   "reason": "Kill a media distancia con mira estable; corta en 28,55 s porque luego baja de 90, 114–136 FPS.",
+   "start": 22.441,
+   "src": [
+    1280,
+    720
+   ],
+   "content": [
+    1280,
+    720,
+    0,
+    0
+   ]
+  },
+  {
+   "idx": 7,
+   "file": "01_parte_006.mp4",
+   "in": 23.4,
+   "out": 26.8,
+   "dur": 3.4,
+   "fps": [
+    106,
+    103,
+    102,
+    96
+   ],
+   "label": "RIFLE · 1080p NATIVO",
+   "tag": "HEADSHOT",
+   "reason": "Única fuente nativa 1920×1080 y con audio real; headshot de rifle al cierre de ronda, 96–107 FPS.",
+   "start": 25.619,
+   "src": [
+    1920,
+    1080
+   ],
+   "content": [
+    1920,
+    1080,
+    0,
+    0
+   ]
+  },
+  {
+   "idx": 8,
+   "file": "07_parte_004.mp4",
+   "in": 10.55,
+   "out": 14.6,
+   "dur": 4.05,
+   "fps": [
+    123,
+    117,
+    116,
+    126
+   ],
+   "label": "RUSH A B",
+   "tag": "CUCHILLO",
+   "reason": "Eliminación con cuchillo durante el rush: la jugada menos habitual del archivo, 113–126 FPS.",
+   "start": 29.136,
+   "src": [
+    1024,
+    768
+   ],
+   "content": [
+    1024,
+    768,
+    0,
+    0
+   ]
+  },
+  {
+   "idx": 9,
+   "file": "07_parte_014.mp4",
+   "in": 18.3,
+   "out": 23.6,
+   "dur": 5.3,
+   "fps": [
+    104,
+    110,
+    118,
+    127,
+    126,
+    113
+   ],
+   "label": "CONTROL DE APARTAMENTOS",
+   "tag": "DOBLE KILL",
+   "reason": "Doble kill controlando Apartamentos; remate a 127 FPS, 104–127 FPS.",
+   "start": 33.412,
+   "src": [
+    1024,
+    768
+   ],
+   "content": [
+    1024,
+    768,
+    0,
+    0
+   ]
+  },
+  {
+   "idx": 10,
+   "file": "07_parte_011.mp4",
+   "in": 22.1,
+   "out": 25.95,
+   "dur": 3.85,
+   "fps": [
+    136,
+    102,
+    106,
+    118,
+    122,
+    106
+   ],
+   "label": "BASE T",
+   "tag": "MULTI-KILL ×4",
+   "reason": "La secuencia con más eliminaciones del archivo (4), entrada por Base T, 100–136 FPS.",
+   "start": 39.177,
+   "src": [
+    1024,
+    768
+   ],
+   "content": [
+    1024,
+    768,
+    0,
+    0
+   ]
+  },
+  {
+   "idx": 11,
+   "file": "07_parte_019.mp4",
+   "in": 2.1,
+   "out": 5.6,
+   "dur": 3.5,
+   "fps": [
+    134,
+    132,
+    126,
+    121,
+    114
+   ],
+   "label": "TRIPLE PRESIÓN",
+   "tag": "RACHA ×3",
+   "reason": "Tres eliminaciones encadenadas; pico de 134 FPS antes del corte, 114–134 FPS.",
+   "start": 43.389,
+   "src": [
+    1024,
+    768
+   ],
+   "content": [
+    1024,
+    768,
+    0,
+    0
+   ]
+  },
+  {
+   "idx": 12,
+   "file": "07_parte_005.mp4",
+   "in": 21.95,
+   "out": 23.55,
+   "dur": 1.6,
+   "fps": [
+    106,
+    104
+   ],
+   "label": "MIRADOR A ESCALERAS",
+   "tag": "RACHA TRIPLE",
+   "reason": "Triple kill desde el mirador; solo 21,95–23,55 s cumple el requisito de FPS, 104–106 FPS.",
+   "start": 47.302,
+   "src": [
+    1024,
+    768
+   ],
+   "content": [
+    1024,
+    768,
+    0,
+    0
+   ]
+  },
+  {
+   "idx": 13,
+   "file": "06_parte_000.mp4",
+   "in": 39.0,
+   "out": 43.35,
+   "dur": 4.35,
+   "fps": [
+    126,
+    128,
+    126,
+    112,
+    112
+   ],
+   "label": "CIERRE DE RONDA",
+   "tag": "CLUTCH FINAL",
+   "reason": "Clutch que cierra la ronda; corta en 43,35 s antes de la caída a 59 FPS, 112–128 FPS.",
+   "start": 49.267,
+   "src": [
+    1024,
+    768
+   ],
+   "content": [
+    1024,
+    768,
+    0,
+    0
+   ]
+  }
+ ]
+}

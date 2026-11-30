@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EVO LABS · Recopilación de jugadas CS2</title>
+<style>
+  :root{--y:#FFCC00;--b:#009EFF;--k:#06090E}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--k);color:#eef2f7;font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif}
+  .wrap{max-width:1180px;margin:0 auto;padding:26px 26px 48px}
+  h1{margin:0;font-size:24px;letter-spacing:.14em;font-weight:800}
+  h1 span{color:var(--y)}
+  p.sub{margin:6px 0 18px;color:#93a1b5;font-size:13px;letter-spacing:.05em}
+  video{width:100%;display:block;background:#000;border:1px solid rgba(255,255,255,.12)}
+  .bar{display:flex;flex-wrap:wrap;gap:12px;margin:16px 0 0}
+  a.btn{padding:11px 18px;background:var(--y);color:#06090E;text-decoration:none;font-weight:800;
+        font-size:12px;letter-spacing:.1em}
+  a.ghost{background:transparent;color:#cfd8e3;border:1px solid rgba(255,255,255,.22)}
+  .meta{margin-top:20px;display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+  .meta div{border-left:3px solid var(--b);padding:8px 12px;background:rgba(255,255,255,.03)}
+  .meta b{display:block;font-size:10px;color:#8f9db1;letter-spacing:.14em;margin-bottom:4px}
+  .meta i{font-style:normal;font-size:15px;font-weight:700}
+  .note{margin-top:18px;font-size:12px;color:#7c8a9d;line-height:1.6}
+</style></head>
+<body><div class="wrap">
+  <h1>EVO <span>LABS</span> · RECOPILACIÓN DE JUGADAS</h1>
+  <p class="sub">CS2 · 13 jugadas · FPS reales contados en pantalla (OCR) · 1080p60</p>
+  <video id="p" controls playsinline preload="metadata" poster="poster.jpg">
+    <source src="recopilacionjugadas.mp4" type="video/mp4">
+    Tu navegador no reproduce MP4 H.264.
+  </video>
+  <div class="bar">
+    <a class="btn" href="recopilacionjugadas.mp4" download>DESCARGAR MP4</a>
+    <a class="btn ghost" href="informe_jugadas.txt" target="_blank">INFORME DE JUGADAS</a>
+    <a class="btn ghost" href="informe_calidad.txt" target="_blank">INFORME DE CALIDAD</a>
+  </div>
+  <div class="meta">
+    <div><b>DURACIÓN</b><i>00:58.10</i></div>
+    <div><b>RESOLUCIÓN</b><i>1920×1080 · 60 fps</i></div>
+    <div><b>CÓDEC</b><i>H.264 High · AAC 48 kHz</i></div>
+    <div><b>BITRATE</b><i>18.1 Mb/s · 127.1 MB</i></div>
+  </div>
+  <p class="note">Montaje: 13 jugadas verificadas por OCR del contador de FPS (&gt;90 en todas las lecturas),
+  cortes sobre grilla de 128 BPM, score original y audio de juego real cuando existe. Informes completos en los
+  botones de arriba.</p>
+</div>
+<script>
+  const v=document.getElementById('p');
+  // el navegador puede bloquear el autoplay con sonido: se intenta y, si falla, queda el control nativo
+  v.play().catch(()=>{});
+</script>
+</body></html>
