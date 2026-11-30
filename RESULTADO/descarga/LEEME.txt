@@ -1,9 +1,10 @@
-RECOPILACION DE JUGADAS - CS2 / EVO LABS
-========================================
-El video final (127 MB) se entrega partido en DOS archivos porque GitHub no
-acepta archivos de mas de 100 MB.
+RECOPILACION DE JUGADAS - CS2 / EVO LABS   (00:58.10 · 1920x1080 · 60 fps)
+==========================================================================
+El video completo pesa 127 MB. GitHub no previsualiza archivos tan grandes,
+pero SI los descarga: en cada archivo usá el boton con flecha hacia abajo
+(Download raw file), arriba a la derecha del visor. "View raw" tambien sirve.
 
-QUE DESCARGAR
+QUE DESCARGAR  (los dos en la misma carpeta)
   parte_A_de_2.bin   (63,5 MB)
   parte_B_de_2.bin   (63,5 MB)
 
