@@ -1,8 +1,9 @@
 #!/bin/sh
-# Une las partes y verifica el MD5 del video final.
+# macOS / Linux: une las 2 partes y verifica el video.
 set -e
 cd "$(dirname "$0")"
-cat parte_*.mp4part > recopilacionjugadas.mp4
-echo "MD5 esperado: 872d241b859cb340d43c3a9c318f86fe"
-md5sum recopilacionjugadas.mp4 || md5 recopilacionjugadas.mp4 || echo "(sin md5 disponible: verificá el tamaño 133256177 bytes)"
-ls -l recopilacionjugadas.mp4
+cat parte_A_de_2.bin parte_B_de_2.bin > recopilacionjugadas.mp4
+echo "Archivo:  recopilacionjugadas.mp4"
+echo "Tamano:   $(wc -c < recopilacionjugadas.mp4) (esperado 133256177)"
+echo "MD5:      $(md5sum recopilacionjugadas.mp4 2>/dev/null | cut -d' ' -f1 || md5 -q recopilacionjugadas.mp4)"
+echo "MD5 esp.: 872d241b859cb340d43c3a9c318f86fe"
