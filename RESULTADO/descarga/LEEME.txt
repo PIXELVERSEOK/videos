@@ -1,7 +1,20 @@
-Partes del montaje final (CS2 EVO LABS).
+RECOPILACION DE JUGADAS - CS2 / EVO LABS
+========================================
 
-Windows: clic derecho en armar.ps1 > "Ejecutar con PowerShell".
-Mac/Linux: sh armar.sh
+El video final (127 MB) se entrega partido en 26 trozos porque el limite por
+archivo de GitHub es de 100 MB.
 
-Resultado: recopilacionjugadas.mp4 (00:58.10, 1920x1080 60fps, H.264, AAC 48 kHz)
-MD5: 872d241b859cb340d43c3a9c318f86fe
+COMO ARMARLO
+  Windows .......... clic derecho en armar.ps1 > "Ejecutar con PowerShell"
+  macOS / Linux .... sh armar.sh
+  A mano ........... cat parte_*.mp4part > recopilacionjugadas.mp4   (orden 01..26)
+
+RESULTADO ESPERADO
+  archivo .......... recopilacionjugadas.mp4
+  tamano ........... 133.256.177 bytes
+  MD5 .............. 872d241b859cb340d43c3a9c318f86fe
+  duracion ......... 00:58.10
+  video ............ H.264 High 4.2, 1920x1080, 60 fps, 18,1 Mb/s
+  audio ............ AAC-LC 48 kHz estereo
+
+Los trozos estan en esta misma carpeta: parte_01.mp4part ... parte_26.mp4part
