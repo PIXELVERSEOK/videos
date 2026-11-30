@@ -1,0 +1,21 @@
+RECOPILACION DE JUGADAS - CS2 / EVO LABS
+========================================
+El video final (127 MB) se entrega partido en DOS archivos porque GitHub no
+acepta archivos de mas de 100 MB.
+
+QUE DESCARGAR
+  parte_A_de_2.bin   (63,5 MB)
+  parte_B_de_2.bin   (63,5 MB)
+
+COMO ARMARLO
+  Windows .......... clic derecho en armar.ps1 > "Ejecutar con PowerShell"
+  macOS / Linux .... sh armar.sh
+  A mano ........... cat parte_A_de_2.bin parte_B_de_2.bin > recopilacionjugadas.mp4
+
+RESULTADO ESPERADO
+  archivo .......... recopilacionjugadas.mp4
+  tamano ........... 133.256.177 bytes
+  MD5 .............. 872d241b859cb340d43c3a9c318f86fe
+  duracion ......... 00:58.10
+  video ............ H.264 High 4.2, 1920x1080, 60 fps, 18,1 Mb/s
+  audio ............ AAC-LC 48 kHz estereo
