@@ -1,22 +1,18 @@
-RECOPILACION DE JUGADAS - CS2 / EVO LABS   (00:58.10 · 1920x1080 · 60 fps)
-==========================================================================
-El video completo pesa 127 MB. GitHub no previsualiza archivos tan grandes,
-pero SI los descarga: en cada archivo usá el boton con flecha hacia abajo
-(Download raw file), arriba a la derecha del visor. "View raw" tambien sirve.
+RECOPILACION DE JUGADAS - CS2 / EVO LABS
+========================================
+El video completo dura 00:58.10. Esta cortado en DOS partes MP4 independientes,
+para que cada archivo entre en los limites de GitHub y puedas descargarlo o
+verlo directamente desde la web.
 
-QUE DESCARGAR  (los dos en la misma carpeta)
-  parte_A_de_2.bin   (63,5 MB)
-  parte_B_de_2.bin   (63,5 MB)
+QUE HAY
+  recopilacionjugadas_parte1.mp4   00:28.8   (64,5 MB)  jugadas 01 a 07
+  recopilacionjugadas_parte2.mp4   00:29.3   (64,0 MB)  jugadas 07 a 13 + cierre
 
-COMO ARMARLO
-  Windows .......... clic derecho en armar.ps1 > "Ejecutar con PowerShell"
-  macOS / Linux .... sh armar.sh
-  A mano ........... cat parte_A_de_2.bin parte_B_de_2.bin > recopilacionjugadas.mp4
+Cada parte se reproduce sola: son MP4 H.264 1920x1080 60 fps con audio AAC.
+En GitHub, abri el archivo y usa el boton de descarga (flecha hacia abajo,
+"Download raw file"); algunas cuentas tambien lo reproducen en el visor.
 
-RESULTADO ESPERADO
-  archivo .......... recopilacionjugadas.mp4
-  tamano ........... 133.256.177 bytes
-  MD5 .............. 872d241b859cb340d43c3a9c318f86fe
-  duracion ......... 00:58.10
-  video ............ H.264 High 4.2, 1920x1080, 60 fps, 18,1 Mb/s
-  audio ............ AAC-LC 48 kHz estereo
+SI QUERES EL ARCHIVO UNICO
+  Windows:  copy /b recopilacionjugadas_parte1.mp4+recopilacionjugadas_parte2.mp4 recopilacionjugadas.mp4
+  Mac/Linux: cat recopilacionjugadas_parte1.mp4 recopilacionjugadas_parte2.mp4 > recopilacionjugadas.mp4
+  (el corte cae sobre un cambio de jugada; el resultado es continuo)

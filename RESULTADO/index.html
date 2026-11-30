@@ -6,98 +6,65 @@
   :root{--y:#FFCC00;--b:#009EFF;--k:#06090E}
   *{box-sizing:border-box}
   body{margin:0;background:var(--k);color:#eef2f7;font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif}
-  .wrap{max-width:1100px;margin:0 auto;padding:28px 24px 56px}
-  h1{margin:0;font-size:25px;letter-spacing:.14em;font-weight:800}
+  .wrap{max-width:1000px;margin:0 auto;padding:28px 22px 56px}
+  h1{margin:0;font-size:24px;letter-spacing:.14em;font-weight:800}
   h1 span{color:var(--y)}
-  p.sub{margin:6px 0 20px;color:#93a1b5;font-size:13px;letter-spacing:.05em}
-  .card{border:1px solid rgba(255,255,255,.13);background:rgba(255,255,255,.025);padding:22px}
-  a.big{display:block;text-align:center;background:var(--y);color:#06090E;text-decoration:none;font-weight:800;
-        font-size:15px;letter-spacing:.08em;padding:18px}
-  a.big.busy{background:#33405a;color:#cfd8e3;pointer-events:none}
-  .prog{margin-top:12px;height:8px;background:rgba(255,255,255,.10);display:none}
-  .prog>i{display:block;height:100%;width:0;background:var(--b)}
-  .msg{margin-top:10px;font-size:12px;color:#8f9db1;min-height:16px}
-  .alt{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
-  a.ghost{padding:10px 15px;border:1px solid rgba(255,255,255,.22);color:#cfd8e3;text-decoration:none;
-          font-size:12px;letter-spacing:.08em;font-weight:700}
-  .meta{margin-top:22px;display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px}
+  p.sub{margin:6px 0 22px;color:#93a1b5;font-size:13px;letter-spacing:.05em}
+  .part{border:1px solid rgba(255,255,255,.13);background:rgba(255,255,255,.025);padding:18px;margin-bottom:16px}
+  .part h2{margin:0 0 4px;font-size:15px;letter-spacing:.06em}
+  .part p{margin:0 0 14px;font-size:12px;color:#8f9db1;letter-spacing:.04em}
+  a.dl{display:block;text-align:center;background:var(--y);color:#06090E;text-decoration:none;font-weight:800;
+       font-size:14px;letter-spacing:.08em;padding:15px}
+  video{width:100%;display:block;background:#000;border:1px solid rgba(255,255,255,.10);margin-bottom:12px}
+  .meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:22px}
   .meta div{border-left:3px solid var(--b);padding:8px 12px;background:rgba(255,255,255,.03)}
   .meta b{display:block;font-size:10px;color:#8f9db1;letter-spacing:.14em;margin-bottom:4px}
-  .meta i{font-style:normal;font-size:15px;font-weight:700}
-  h2{font-size:13px;letter-spacing:.16em;color:var(--y);margin:26px 0 10px}
-  ol{color:#a9b6c6;font-size:13px;line-height:1.75;margin:0;padding-left:20px}
-  code{background:rgba(255,255,255,.07);padding:2px 6px;font-size:12px;color:#dfe7f1}
+  .meta i{font-style:normal;font-size:14px;font-weight:700}
+  code{background:rgba(255,255,255,.07);padding:2px 6px;font-size:12px}
 </style></head>
 <body><div class="wrap">
   <h1>EVO <span>LABS</span> · RECOPILACIÓN DE JUGADAS</h1>
-  <p class="sub">CS2 · 13 jugadas · FPS reales contados en pantalla (OCR) · 1080p60</p>
+  <p class="sub">CS2 · 13 jugadas · FPS reales contados en pantalla (OCR) · 1080p60 · 00:58.10 en total</p>
 
-  <div class="card">
-    <a class="big" id="dl" href="#">DESCARGAR VIDEO COMPLETO · 127 MB</a>
-    <div class="prog" id="prog"><i id="bar"></i></div>
-    <div class="msg" id="msg">Se unen las dos partes en el navegador y se guarda como <code>recopilacionjugadas.mp4</code>.</div>
-    <div class="alt">
-      <a class="ghost" id="pa" href="parte_A_de_2.bin" download>PARTE A · 63,5 MB</a>
-      <a class="ghost" id="pb" href="parte_B_de_2.bin" download>PARTE B · 63,5 MB</a>
-      <a class="ghost" href="informe_jugadas.txt" target="_blank">INFORME DE JUGADAS</a>
-      <a class="ghost" href="informe_calidad.txt" target="_blank">INFORME DE CALIDAD</a>
-    </div>
+  <div class="part">
+    <h2>PARTE 1 · 00:28.8</h2>
+    <p>Jugadas 01 a 07 · 64,5 MB</p>
+    <video controls playsinline preload="metadata" poster="poster.jpg">
+      <source src="descarga/recopilacionjugadas_parte1.mp4" type="video/mp4">
+    </video>
+    <a class="dl" href="descarga/recopilacionjugadas_parte1.mp4" download>DESCARGAR PARTE 1 (MP4)</a>
+  </div>
+
+  <div class="part">
+    <h2>PARTE 2 · 00:29.3</h2>
+    <p>Jugadas 07 a 13 + cierre de marca · 64,0 MB</p>
+    <video controls playsinline preload="metadata" poster="poster.jpg">
+      <source src="descarga/recopilacionjugadas_parte2.mp4" type="video/mp4">
+    </video>
+    <a class="dl" href="descarga/recopilacionjugadas_parte2.mp4" download>DESCARGAR PARTE 2 (MP4)</a>
+  </div>
+
+  <div class="part">
+    <h2>INFORMES</h2>
+    <p>Selección de jugadas y control de calidad</p>
+    <a class="dl" style="background:transparent;border:1px solid rgba(255,255,255,.22);color:#cfd8e3"
+       href="informe_jugadas.txt" target="_blank">INFORME DE JUGADAS</a>
+    <div style="height:10px"></div>
+    <a class="dl" style="background:transparent;border:1px solid rgba(255,255,255,.22);color:#cfd8e3"
+       href="informe_calidad.txt" target="_blank">INFORME DE CALIDAD</a>
   </div>
 
   <div class="meta">
-    <div><b>DURACIÓN</b><i>00:58.10</i></div>
+    <div><b>DURACIÓN TOTAL</b><i>00:58.10</i></div>
     <div><b>RESOLUCIÓN</b><i>1920×1080 · 60 fps</i></div>
     <div><b>CÓDEC</b><i>H.264 High · AAC 48 kHz</i></div>
     <div><b>BITRATE</b><i>18,1 Mb/s</i></div>
   </div>
 
-  <h2>SI EL BOTÓN FALLA</h2>
-  <ol>
-    <li>Descargá <b>PARTE A</b> y <b>PARTE B</b> con los botones de arriba (van a la misma carpeta).</li>
-    <li>Windows: clic derecho en <code>armar.ps1</code> → «Ejecutar con PowerShell».</li>
-    <li>Mac/Linux: <code>sh armar.sh</code> en esa carpeta.</li>
-    <li>A mano: <code>cat parte_A_de_2.bin parte_B_de_2.bin &gt; recopilacionjugadas.mp4</code></li>
-    <li>Debe dar <b>133.256.177 bytes</b> y MD5 <code>872d241b859cb340d43c3a9c318f86fe</code>.</li>
-  </ol>
-</div>
-<script>
-const PARTS = ["parte_A_de_2.bin","parte_B_de_2.bin"];
-const btn = document.getElementById('dl'), bar = document.getElementById('bar'),
-      prog = document.getElementById('prog'), msg = document.getElementById('msg');
-async function download(){
-  btn.classList.add('busy'); btn.textContent = 'PREPARANDO DESCARGA…';
-  prog.style.display='block'; msg.textContent = 'Descargando partes…';
-  try{
-    const blobs = [];
-    for (let i=0;i<PARTS.length;i++){
-      const res = await fetch(PARTS[i], {cache:'no-store'});
-      if(!res.ok) throw new Error('HTTP '+res.status);
-      const total = +res.headers.get('content-length') || 0;
-      const reader = res.body.getReader(); let got = 0; const chunks=[];
-      for(;;){
-        const {done,value} = await reader.read();
-        if(done) break;
-        chunks.push(value); got += value.length;
-        const base = i/PARTS.length*100, share = total ? got/total*(100/PARTS.length) : 0;
-        bar.style.width = (base+share).toFixed(1)+'%';
-        msg.textContent = `Parte ${i+1}/${PARTS.length} · ${(got/1048576).toFixed(1)} MB`;
-      }
-      blobs.push(new Blob(chunks));
-    }
-    msg.textContent = 'Uniendo…';
-    const full = new Blob(blobs, {type:'video/mp4'});
-    const url = URL.createObjectURL(full);
-    const a = document.createElement('a');
-    a.href = url; a.download = 'recopilacionjugadas.mp4'; document.body.appendChild(a); a.click(); a.remove();
-    setTimeout(()=>URL.revokeObjectURL(url), 60000);
-    bar.style.width='100%'; msg.textContent = 'Listo: '+ (full.size/1048576).toFixed(1) +' MB descargados.';
-    btn.classList.remove('busy'); btn.textContent = 'DESCARGAR VIDEO COMPLETO · 127 MB';
-  }catch(e){
-    msg.textContent = 'No se pudo unir automáticamente ('+e.message+'). Usá las PARTES A y B y armalo con armar.ps1 / armar.sh.';
-    btn.classList.remove('busy'); btn.textContent = 'DESCARGAR VIDEO COMPLETO · 127 MB';
-    prog.style.display='none';
-  }
-}
-btn.addEventListener('click', e => { e.preventDefault(); download(); });
-</script>
-</body></html>
+  <p style="margin-top:24px;font-size:12px;color:#7c8a9d;line-height:1.7">
+    Para unir las dos partes en un solo archivo:
+    <code>copy /b parte1.mp4+parte2.mp4 video.mp4</code> (Windows) ·
+    <code>cat parte1.mp4 parte2.mp4 &gt; video.mp4</code> (Mac/Linux).
+    El corte cae sobre un cambio de jugada, así que el resultado es continuo.
+  </p>
+</div></body></html>
