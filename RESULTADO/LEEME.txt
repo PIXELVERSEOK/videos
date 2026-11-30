@@ -1,22 +1,28 @@
-RECOPILACION DE JUGADAS - CS2 / EVO LABS   (00:58.10 · 1920x1080 · 60 fps)
-==========================================================================
-El video completo pesa 127 MB. GitHub no previsualiza archivos tan grandes,
-pero SI los descarga: en cada archivo usá el boton con flecha hacia abajo
-(Download raw file), arriba a la derecha del visor. "View raw" tambien sirve.
+RECOPILACION DE JUGADAS - CS2 / EVO LABS
+========================================
+IMPORTANTE: GitHub NUNCA previsualiza videos en la vista de codigo. El mensaje
+"Sorry about that, but we can't show files that are this big right now" aparece
+aunque el archivo pese 3 MB: no significa que el video este roto ni que el link
+no funcione. En esa misma pagina esta el boton de descarga (icono de flecha
+hacia abajo, a la derecha de "Raw" y "Copy raw").
 
-QUE DESCARGAR  (los dos en la misma carpeta)
-  parte_A_de_2.bin   (63,5 MB)
-  parte_B_de_2.bin   (63,5 MB)
+DESCARGA DIRECTA (un clic, sin pasar por la vista de codigo):
+  Parte 1 - 00:30.0 - 72,7 MB
+  https://raw.githubusercontent.com/PIXELVERSEOK/videos/arena/aba4d533-videos/RESULTADO/descarga/recopilacionjugadas_parte1.mp4
 
-COMO ARMARLO
-  Windows .......... clic derecho en armar.ps1 > "Ejecutar con PowerShell"
-  macOS / Linux .... sh armar.sh
-  A mano ........... cat parte_A_de_2.bin parte_B_de_2.bin > recopilacionjugadas.mp4
+  Parte 2 - 00:28.1 - 60,9 MB
+  https://raw.githubusercontent.com/PIXELVERSEOK/videos/arena/aba4d533-videos/RESULTADO/descarga/recopilacionjugadas_parte2.mp4
 
-RESULTADO ESPERADO
-  archivo .......... recopilacionjugadas.mp4
-  tamano ........... 133.256.177 bytes
-  MD5 .............. 872d241b859cb340d43c3a9c318f86fe
-  duracion ......... 00:58.10
-  video ............ H.264 High 4.2, 1920x1080, 60 fps, 18,1 Mb/s
-  audio ............ AAC-LC 48 kHz estereo
+  Si el navegador abre el video en vez de descargarlo: clic derecho sobre el
+  link > "Guardar enlace como...".
+
+QUE SON
+  Dos MP4 independientes, reproducibles por separado, cortados en 30,0 s
+  (limite exacto de GOP, sin cuadros rotos al final de cada parte).
+  H.264 High, 1920x1080, 60 fps, AAC 48 kHz, +faststart.
+
+UNIRLAS EN UN SOLO ARCHIVO (opcional)
+  Windows:   copy /b recopilacionjugadas_parte1.mp4+recopilacionjugadas_parte2.mp4 recopilacionjugadas.mp4
+  Mac/Linux: cat recopilacionjugadas_parte1.mp4 recopilacionjugadas_parte2.mp4 > recopilacionjugadas.mp4
+
+  Video completo original: 00:58.10 · 133.256.177 bytes · MD5 872d241b859cb340d43c3a9c318f86fe

@@ -1,18 +1,28 @@
 RECOPILACION DE JUGADAS - CS2 / EVO LABS
 ========================================
-El video completo dura 00:58.10. Esta cortado en DOS partes MP4 independientes,
-para que cada archivo entre en los limites de GitHub y puedas descargarlo o
-verlo directamente desde la web.
+IMPORTANTE: GitHub NUNCA previsualiza videos en la vista de codigo. El mensaje
+"Sorry about that, but we can't show files that are this big right now" aparece
+aunque el archivo pese 3 MB: no significa que el video este roto ni que el link
+no funcione. En esa misma pagina esta el boton de descarga (icono de flecha
+hacia abajo, a la derecha de "Raw" y "Copy raw").
 
-QUE HAY
-  recopilacionjugadas_parte1.mp4   00:28.8   (64,5 MB)  jugadas 01 a 07
-  recopilacionjugadas_parte2.mp4   00:29.3   (64,0 MB)  jugadas 07 a 13 + cierre
+DESCARGA DIRECTA (un clic, sin pasar por la vista de codigo):
+  Parte 1 - 00:30.0 - 72,7 MB
+  https://raw.githubusercontent.com/PIXELVERSEOK/videos/arena/aba4d533-videos/RESULTADO/descarga/recopilacionjugadas_parte1.mp4
 
-Cada parte se reproduce sola: son MP4 H.264 1920x1080 60 fps con audio AAC.
-En GitHub, abri el archivo y usa el boton de descarga (flecha hacia abajo,
-"Download raw file"); algunas cuentas tambien lo reproducen en el visor.
+  Parte 2 - 00:28.1 - 60,9 MB
+  https://raw.githubusercontent.com/PIXELVERSEOK/videos/arena/aba4d533-videos/RESULTADO/descarga/recopilacionjugadas_parte2.mp4
 
-SI QUERES EL ARCHIVO UNICO
-  Windows:  copy /b recopilacionjugadas_parte1.mp4+recopilacionjugadas_parte2.mp4 recopilacionjugadas.mp4
+  Si el navegador abre el video en vez de descargarlo: clic derecho sobre el
+  link > "Guardar enlace como...".
+
+QUE SON
+  Dos MP4 independientes, reproducibles por separado, cortados en 30,0 s
+  (limite exacto de GOP, sin cuadros rotos al final de cada parte).
+  H.264 High, 1920x1080, 60 fps, AAC 48 kHz, +faststart.
+
+UNIRLAS EN UN SOLO ARCHIVO (opcional)
+  Windows:   copy /b recopilacionjugadas_parte1.mp4+recopilacionjugadas_parte2.mp4 recopilacionjugadas.mp4
   Mac/Linux: cat recopilacionjugadas_parte1.mp4 recopilacionjugadas_parte2.mp4 > recopilacionjugadas.mp4
-  (el corte cae sobre un cambio de jugada; el resultado es continuo)
+
+  Video completo original: 00:58.10 · 133.256.177 bytes · MD5 872d241b859cb340d43c3a9c318f86fe
